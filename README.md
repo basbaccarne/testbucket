@@ -22,6 +22,9 @@ This should also help novice e-prototyping **industrial design students**, creat
 ## Actuators
 * [audio](/actuators/audio/)
 * [ledstrips](/actuators/ledstrips/)
+* motors
+  * [stepper](/actuators/motors/stepper.md)
+
 
 ## Sensors
 * [Rotary encoders](/sensors/rotary_encoder/)
